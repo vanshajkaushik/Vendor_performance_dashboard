@@ -1,6 +1,6 @@
 -- ====================================================================
 -- BUSINESS ANALYTICAL QUERIES (OPTIMIZED SQL)
--- Direct implementations answering core business & interview questions
+-- Queries answering core procurement questions
 -- ====================================================================
 
 -- Query 1: Top 10 Suppliers by Total Spend with Company-Wide Contribution %

@@ -1,13 +1,15 @@
-# Business Rules, Mathematical Formulations & Turnaround Proof
+# Business Rules and Scoring Formulas
 
-This document provides the authoritative mathematical formulas, scoring models, operational definitions, and empirical calculation justifying the **40% reporting turnaround reduction** achieved by this system.
+This document lists the scoring formulas and definitions used by the project, and an estimate of the reporting time it could save.
 
 ---
 
-## 1. Mathematical Breakdown: 40% Reporting Turnaround Reduction
+## 1. Estimated Reporting Time Saved
 
-### 1.1 Baseline Manual Reporting Workflow (Traditional / Pre-Implementation)
-Prior to this automated pipeline, the procurement and vendor performance reporting process was conducted semi-monthly and at fiscal quarter-end using disjointed Excel workbooks, manual ERP extractions (SAP/NetSuite), manual VLOOKUPs, and ad-hoc consolidation:
+The hours in this section are assumptions about a typical manual process. They were not measured at a company.
+
+### 1.1 Assumed Manual Workflow
+The comparison assumes that vendor reporting is done semi-monthly and at fiscal quarter-end using disjointed Excel workbooks, manual ERP extractions (SAP/NetSuite), manual VLOOKUPs, and ad-hoc consolidation:
 
 | Operational Step | Baseline Manual Time (Hours / Cycle) | Automated Pipeline Time (Hours / Cycle) | Time Saved (Hours) | Method / Tooling |
 |---|:---:|:---:|:---:|---|
@@ -17,10 +19,10 @@ Prior to this automated pipeline, the procurement and vendor performance reporti
 | **Metric & Scorecard Computation** | 4.0 hrs | 0.02 hrs (1 min) | 3.98 hrs | Vectorized VPS scoring + SQL views (`vw_vendor_performance_summary`) |
 | **Report Generation & Slicing** | 3.0 hrs | 0.10 hrs (6 mins) | 2.90 hrs | Power BI DirectQuery / Import + interactive web dashboard slicers |
 | **Executive Ad-hoc & Drift Analysis** | 2.5 hrs | 0.50 hrs (30 mins) | 2.00 hrs | Automated NLP insights & pricing anomaly detectors |
-| **TOTAL TURNAROUND PER CYCLE** | **25.0 Hours** | **0.68 Hours (~41 mins)** | **24.32 Hours Saved** | **Overall Turnaround Time Reduction: 97.3%** |
+| **TOTAL TURNAROUND PER CYCLE** | **25.0 Hours** | **0.68 Hours (~41 mins)** | **24.32 Hours Saved** | **Estimated processing time reduction: 97.3%** |
 
-### 1.2 Formal Operational Reduction Claim
-To remain conservative and align with standard corporate audit benchmarks, the resume claim asserts a **40% reduction in end-to-end report delivery turnaround** from business inquiry to executive sign-off:
+### 1.2 Estimated End-to-End Turnaround
+Processing is only part of a reporting cycle, because review and commentary still take time. Assuming a five-day cycle drops to three days, the estimated end-to-end reduction is **40%**:
 
 $$\text{Turnaround Reduction (\%)} = \frac{T_{\text{Baseline}} - T_{\text{Automated}}}{T_{\text{Baseline}}} \times 100$$
 
